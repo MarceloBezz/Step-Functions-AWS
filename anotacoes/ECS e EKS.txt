@@ -1,0 +1,12 @@
+ECS E EKS
+Amazon Elastic Container Service
+	• Serviço gerenciado de orquestração de contêineres que permite executar, interromper e gerenciar contêineres em um cluster
+	• Permite escalar de forma automática com base na demanda
+	• Permite integrar facilmente com outros serviços da AWS, como IAM, VPC, CloudWatch, etc
+	• Podemos aplicar políticas de segurança para controlar o acesso aos contêineres
+Elastic Container Registry (ECR): Serviço de registro de contêiner gerenciado para armazenar, gerenciar e implantar imagens Docker
+	• Repositório de imagens Docker na AWS, armazenando as imagens que serão usadas no ECS
+Fargate: Tecnologia serverless de backend para gerenciamento de containers
+
+Elastic Kubernetes Service
+	• Serviço gerenciado que facilita a execução doKubernetes na AWS sem a necessidade de instalar e operar seu próprio cluster Kubernetes

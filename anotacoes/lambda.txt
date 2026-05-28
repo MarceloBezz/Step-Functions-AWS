@@ -1,0 +1,5 @@
+AWS Lambda
+	• Executa código em resposta a eventos e gerencia automaticamente seus recursos de computação
+	• Serverless
+	• Escalonamento automático
+URL da função: URL que, ao ser acessada, executa a função

@@ -1,0 +1,20 @@
+SNS E SQS
+Amazon Simple Notification Service
+	• Serviço de mensagens assíncronas para notificações de mensagens entre aplicativos dsitribuídos e microsserviços
+	• Permite o envio de notificações push para dispositivos móveis, mensagens de texto, e-mails ou integrações com outros serviços da AWS, como o Amazon SQS ou o AWS Lambda
+	• 
+	• Tópicos:
+		○ pontos de acesso entre o Publisher e o Subscriber
+		○ Pode ser dividido em 2 tipos, configurados no subscriber:
+			§ FIFO(First In, First Out): limite de 300 publicações por segundo
+			§ Padrão: mais flexível e menos rigoroso que o FIFO. Não visa ordenar por ordem de chegada, mas pode entregar uma mensagem mais de uma vez
+
+Amazon Simple Queue Service
+	• Sistema de entrega de mensagens
+	• Muito utilizado para integrações entre sistemas
+	• Oferece suporte a várias filas, incluindo padrão e FIFO
+	• Suaviza o tráfego de rajadas e garante um processamento consistente
+
+SNS vs SQS
+	• O SNS funciona como um sistema de transmissão, o que o torna ideal para alertar rapidamente usuários de um determinado produto
+	• O SQS funciona como uma fila de mensagens, fornecendo dados a vários componentes de aplicativos de forma ordenada e independente
